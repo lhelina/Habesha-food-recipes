@@ -1,0 +1,76 @@
+[
+  {
+    "id": "0001",
+    "type": "main dish",
+    "name": "Doro Wot",
+    "price": "$7.99",
+    "ingredients": {
+      "protein": {
+        "name": "Chicken",
+        "preparation": "Slow-cooked in spicy berbere sauce"
+      },
+      "salsa": {
+        "name": "Spicy Berbere Sauce",
+        "spiciness": "Hot"
+      },
+      "toppings": [
+        {
+          "name": "Injera",
+          "quantity": "2 pieces",
+          "ingredients": ["Teff flour", "Water"]
+        },
+        {
+          "name": "Boiled Egg",
+          "quantity": "1 ",
+          "ingredients": ["Egg"]
+        }
+      ]
+    }
+  },
+  {
+    "id": "0002",
+    "type": "main dish",
+    "name": "Kitfo",
+    "price": "$8.49",
+    "ingredients": {
+      "protein": {
+        "name": "Beef",
+        "preparation": "Minced and seasoned with mitmita & niter kibbeh"
+      },
+      "salsa": {
+        "name": "Mitmita Spice Mix",
+        "spiciness": "Very Hot"
+      },
+      "toppings": [
+        {
+          "name": "Injera",
+          "quantity": "2 pieces",
+          "ingredients": ["Teff flour", "Water"]
+        }
+      ]
+    }
+  },
+  {
+    "id": "0003",
+    "type": "main dish",
+    "name": "Shiro",
+    "price": "$5.99",
+    "ingredients": {
+      "protein": {
+        "name": "Chickpea Powder",
+        "preparation": "Slow-cooked with onions, garlic, and oil"
+      },
+      "salsa": {
+        "name": "Shiro Sauce",
+        "spiciness": "Mild to Medium"
+      },
+      "toppings": [
+        {
+          "name": "Injera",
+          "quantity": "3 pieces",
+          "ingredients": ["Teff flour", "Water"]
+        }
+      ]
+    }
+  }
+]
